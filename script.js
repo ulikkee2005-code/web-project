@@ -1,12 +1,13 @@
+// แสดงข้อความเมื่อเปิดเว็บไซต์
+console.log("Web Project is running!");
 
+// ฟังก์ชันแสดงข้อความ
 function showMessage() {
-    console.log("Hello from Backend!");
+    document.getElementById("result").textContent =
+        "Hello! Welcome to My Website!";
 }
 
-function calculateSum(a, b) {
-    return a + b;
-}
-
-showMessage();
-
-console.log("Result:", calculateSum(10, 20));
+// รับการคลิกจากปุ่ม
+document.getElementById("messageButton").addEventListener("click", function() {
+    showMessage();
+});

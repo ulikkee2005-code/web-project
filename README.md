@@ -10,36 +10,46 @@
 
 ## 2. เครื่องมือที่ใช้
 - Visual Studio Code
-- Git และ GitHub
-- HTML, CSS และ JavaScript
+- Git
+- GitHub
+- HTML
+- CSS
+- JavaScript
 
 ## 3. โครงสร้าง Branch
-- **master:** Branch หลักสำหรับรวมโค้ดทั้งหมด
-- **frontend:** จัดเก็บไฟล์ `index.html` และ `style.css`
-- **backend:** จัดเก็บไฟล์ `script.js`
+- master: Branch หลักสำหรับรวมโค้ดทั้งหมด
+- frontend: Branch สำหรับพัฒนาส่วนหน้าของเว็บไซต์
+- backend: Branch สำหรับพัฒนาส่วน JavaScript
 
 ## 4. หลักการทำงานของเว็บไซต์
 
-1. **HTML:** สร้างโครงสร้างและเนื้อหาของเว็บไซต์ เช่น หัวข้อ ข้อความ และปุ่ม
-2. **CSS:** ตกแต่งเว็บไซต์ เช่น สี ขนาดตัวอักษร และการจัดวาง
-3. **JavaScript:** ควบคุมการทำงานและเพิ่มการโต้ตอบกับผู้ใช้ เช่น การกดปุ่มและแสดงข้อความ
-4. **Browser:** โหลดไฟล์ HTML, CSS และ JavaScript เพื่อแสดงผลเป็นเว็บไซต์ที่ผู้ใช้สามารถใช้งานได้
+1. HTML ใช้สร้างโครงสร้างและเนื้อหาของเว็บไซต์
+2. CSS ใช้ตกแต่งสี รูปแบบ และการจัดวางเว็บไซต์
+3. JavaScript ใช้ควบคุมการทำงาน เช่น การกดปุ่มและแสดงข้อความ
+4. Browser ใช้แสดงผลเว็บไซต์ให้ผู้ใช้สามารถใช้งานได้
 
-## 5. การทำงานร่วมกันด้วย GitHub
+## 5. การทำงานของ GitHub
 
-แยกการพัฒนาออกเป็น 2 Branch คือ Frontend และ Backend จากนั้นบันทึกการเปลี่ยนแปลงด้วย Commit และนำทั้งสอง Branch มารวมกันด้วย Merge เข้าสู่ Branch `master`
+แยกการพัฒนาเป็น Branch frontend และ backend
+จากนั้นใช้ Commit เพื่อบันทึกการเปลี่ยนแปลง
+และใช้ Merge เพื่อนำโค้ดทั้งสอง Branch
+มารวมไว้ใน Branch master
 
 ## 6. โครงสร้างไฟล์
 
 web-project/
-├── README.md
-├── index.html
-├── style.css
-└── script.js
+├── backend/
+│   └── script.js
+├── frontend/
+│   ├── index.html
+│   └── style.css
+└── README.md
 
 ## 7. ผลลัพธ์ที่ได้
 
-ได้เว็บไซต์ตัวอย่างที่พัฒนาด้วย HTML, CSS และ JavaScript พร้อมฝึกการจัดการ Branch, Commit และ Merge ผ่าน GitHub
+ได้เว็บไซต์ตัวอย่างที่สามารถแสดงเนื้อหา
+ตกแต่งหน้าเว็บไซต์ และตอบสนองต่อการกดปุ่ม
+พร้อมฝึกการใช้งาน Git และ GitHub
 
 ## 8. Repository
 
